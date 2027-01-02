@@ -1,16 +1,37 @@
-# React + Vite
+A modern personal bookmark manager built with React and Tailwind CSS. Organize, search, categorize and manage your favorite links.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+✨ Features
+Add, edit and delete bookmarks
+Organize links into categories
+Search saved links
+Mark links as favorites
+Copy URLs to clipboard
+Persistent storage using LocalStorage
+Responsive user interface
+🛠️ Technologies
+React
+JavaScript
+Tailwind CSS
+Vite
+Lucide React
+Browser LocalStorage
+🚀 Installation
+Clone the repository
 
-Currently, two official plugins are available:
+git clone https://github.com/Mashi0629/linknest.git
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Install dependencies
 
-## React Compiler
+npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Start development server
 
-## Expanding the Oxlint configuration
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+📸 Screenshots
+Coming soon!
+
+👩‍💻 Developer
+Developed by Mashi.
+
+GitHub: https://github.com/Mashi0629
